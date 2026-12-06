@@ -106,6 +106,9 @@ The global video editing software and creator economy tooling market is estimate
 
 **Recommended Toolchains**: **Kdenlive** or **Shotcut** + **Blender** for complex projects + **LosslessCut** for fast trimming + **FFmpeg** for final optimization.
 
+- **[Kling AI Agent Skills & MCP](https://github.com/klingai-tech/claude-plugin)** [![GitHub_Stars](https://img.shields.io/github/stars/klingai-tech/claude-plugin?style=social&color=white)](https://github.com/klingai-tech/claude-plugin/stargazers)  
+  Official MIT-licensed agent skills and OAuth 2.1 remote MCP server (`https://kling.ai/mcp/plugin`) for generating YouTube B-roll, Shorts, thumbnails, and character-consistent scenes.
+
 ## 🤝 How to Contribute
 
 1. Fork the repo.
