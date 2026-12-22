@@ -58,6 +58,8 @@ The global video editing software and creator economy tooling market is estimate
 
 ### 🚀 Advanced & Specialized Platforms
 
+- **[MV Buddy Lyric Video Maker](https://mvbuddy.com/guides/lyric-video-maker)** (SaaS, free browser tool) - Time lyrics to an MP3 by tapping each line or pasting LRC timestamps. Export an SRT subtitle track for an existing video or an MP4 with the lyrics on screen.
+
 **Other notable mentions**: Filmora, HitFilm, and various AI-assisted editing tools.
 
 ## 🔓 Open-Source GitHub Projects
